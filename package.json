@@ -19,7 +19,7 @@
   "homepage": "https://github.com/LuceroSDJ/bamazon#readme",
   "dependencies": {
     "dotenv": "^6.2.0",
-    "inquirer": "^6.2.2",
+    "inquirer": "^14.0.0",
     "mysql": "^2.16.0"
   }
 }
